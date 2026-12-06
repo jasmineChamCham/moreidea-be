@@ -6,16 +6,12 @@ import { json, urlencoded } from 'express';
 import * as compression from 'compression';
 import { DocumentBuilder, SwaggerModule } from '@nestjs/swagger';
 import { config } from 'dotenv';
-import * as cookieParser from 'cookie-parser';
-import { ConfigService } from '@nestjs/config';
 
 config();
 const port = process.env.PORT || process.env.port || 5757;
 
 async function bootstrap() {
   const app = await NestFactory.create(AppModule, { bufferLogs: true });
-  const configService = app.get(ConfigService);
-  const cookieSecret = configService.get<string>('COOKIE_SECRET');
 
   app.use(helmet());
   app.use((req, res, next) => {
@@ -25,7 +21,6 @@ async function bootstrap() {
   app.use(compression());
   app.use(json({ limit: '1gb' }));
   app.use(urlencoded({ extended: true, limit: '1gb' }));
-  app.use(cookieParser(cookieSecret));
   app.enableCors();
   app.enableVersioning();
 
@@ -42,7 +37,6 @@ async function bootstrap() {
     .setTitle('MoreIdea API')
     .setDescription('API document')
     .setVersion('1.0')
-    .addBearerAuth()
     .build();
 
   const document = SwaggerModule.createDocument(app, config);

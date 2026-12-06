@@ -199,10 +199,9 @@ export class GeminiService {
     hintTitle?: string,
   ): Promise<ExtractionResult> {
     const fallbackModels = [
-      // GeminiModel.GEMINI_2_5_FLASH,
+      GeminiModel.GEMINI_FLASH_LATEST,
       GeminiModel.GEMINI_2_5_PRO,
       GeminiModel.GEMINI_2_5_FLASH_LITE,
-      GeminiModel.GEMINI_3_PRO_PREVIEW,
     ];
 
     const generateResponse = async (modelName: string) => {
@@ -799,9 +798,9 @@ Ensure the response is ONLY a JSON object and nothing else. If you are unsure, m
     ideas: any[],
   ): Promise<GeneratedContent> {
     const fallbackModels = [
-      GeminiModel.GEMINI_3_PRO_PREVIEW,
       GeminiModel.GEMINI_2_5_PRO,
       GeminiModel.GEMINI_2_5_FLASH_LITE,
+      GeminiModel.GEMINI_FLASH_LATEST,
     ];
 
     const generateResponse = async (modelName: string) => {

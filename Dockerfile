@@ -1,11 +1,6 @@
 # ─── Development Image ─────────────────────────────────────────────────────
 FROM node:20
 
-# Build arguments
-ARG DATABASE_URL
-ARG DIRECT_URL
-ARG QDRANT_URL
-
 # Install system dependencies required for ONNX runtime
 RUN apt-get update && apt-get install -y \
     libglib2.0-0 \

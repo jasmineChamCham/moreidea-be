@@ -47,8 +47,7 @@ Built with a high-performance, scalable back-end architecture to ensure your wis
 - **Framework**: [NestJS](https://nestjs.com/) (The scalability champion)
 - **Engine**: [TypeScript](https://www.typescriptlang.org/) (Static typing for zero-loss data)
 - **Design Strategy**: **CQRS Pattern** (Clean separation of concerns)
-- **Data Layer**: [Prisma](https://www.prisma.io/) & [PostgreSQL](https://www.postgresql.org/)
-- **Gatekeeper**: Passport.js (JWT, Google OAuth2)
+- **Data Layer**: [Prisma](https://www.prisma.io/) & [PostgreSQL](https://www.postgresql.org/) (Neon)
 
 ---
 

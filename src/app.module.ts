@@ -1,4 +1,3 @@
-import { PassportModule } from '@nestjs/passport';
 import { ConfigModule } from '@nestjs/config';
 import { Module } from '@nestjs/common';
 import { GeminiModule } from './modules/gemini/gemini.module';
@@ -17,7 +16,6 @@ import { AnchorsModule } from './modules/anchors/anchors.module';
   imports: [
     ConfigModule.forRoot({ isGlobal: true }),
     AnchorsModule,
-    PassportModule,
     GeminiModule,
     MentorsModule,
     SourcesModule,

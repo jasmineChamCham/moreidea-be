@@ -1,5 +1,4 @@
 import { Prisma } from '@prisma/client';
-import * as bcrypt from 'bcrypt';
 
 export const filterString = (
   search?: string,
@@ -9,16 +8,6 @@ export const filterString = (
     return { contains: search, mode };
   }
   return undefined;
-};
-
-export const hashString = (password: string) => {
-  const saltRounds = 10;
-
-  const salt = bcrypt.genSaltSync(saltRounds);
-
-  const hashedPassword = bcrypt.hashSync(password, salt);
-
-  return hashedPassword;
 };
 
 export const generateTextForSourceIdea = (ideaText: string, core?: string) => {
