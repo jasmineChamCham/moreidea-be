@@ -58,6 +58,7 @@ export class SearchRelevantContentHandler implements IQueryHandler<SearchRelevan
     const sourceIdeas = sourceIdeaResults.map(result => ({
       id: result.id,
       ideaText: result.payload.text,
+      sourceId: result.payload.sourceId,
       sourceUrl: result.payload.sourceUrl,
       core: result.payload.core,
       importance: result.payload.importance,

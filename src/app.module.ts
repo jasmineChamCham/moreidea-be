@@ -9,7 +9,6 @@ import { QuotesModule } from './modules/quotes/quotes.module';
 import { SemanticSearchModule } from './modules/semantic-search/semantic-search.module';
 import { QdrantModule } from './modules/qdrant/qdrant.module';
 import { EmbeddingsModule } from './modules/embeddings/embeddings.module';
-import { ContentsModule } from './modules/contents/contents.module';
 import { AnchorsModule } from './modules/anchors/anchors.module';
 
 @Module({
@@ -25,7 +24,6 @@ import { AnchorsModule } from './modules/anchors/anchors.module';
     SemanticSearchModule,
     QdrantModule,
     EmbeddingsModule,
-    ContentsModule,
   ],
   controllers: [],
   providers: [],
